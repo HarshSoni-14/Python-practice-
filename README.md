@@ -1,4 +1,4 @@
-# Python-practice
+# python-practice
 Daily python practice repository.
 
 ### Day 1 (03/12/2026)
