@@ -8,7 +8,8 @@ A structured, hands-on Python practice repository documenting my progression fro
 python-practice/
 ├── 01_basics/              # Input/output, conditionals, loops, and patterns
 ├── 02_data_structures/     # Lists, strings, and dictionary processing
-└── 03_functions_and_cli/   # Reusable functions and menu-driven CLI apps
+├── 03_functions_and_cli/   # Reusable functions and menu-driven CLI apps
+└── 04_error_handling/      # Exception handling (try/except) and crash-proof CLI apps
 ```
 
 ## Programs Index
@@ -27,6 +28,9 @@ python-practice/
 | 10 | [`calculate_total.py`](./03_functions_and_cli/calculate_total.py) | `03_functions_and_cli` | Functions, default parameters, `return`, `round()` |
 | 11 | [`word_frequency.py`](./03_functions_and_cli/word_frequency.py) | `03_functions_and_cli` | String cleaning (`.lower()`, `.strip()`), `.get()` counting |
 | 12 | [`contact_book.py`](./03_functions_and_cli/contact_book.py) | `03_functions_and_cli` | Modular functions, `while True` loop, CRUD on dicts |
+| 13 | [`safe_divider.py`](./04_error_handling/safe_divider.py) | `04_error_handling` | `try / except`, `ValueError`, `ZeroDivisionError`, `while True` |
+| 14 | [`safe_list_picker.py`](./04_error_handling/safe_list_picker.py) | `04_error_handling` | List indexing, `ValueError`, `IndexError`, safe quit loop |
+| 15 | [`safe_calculator.py`](./04_error_handling/safe_calculator.py) | `04_error_handling` | Modular functions, DRY refactoring, crash-proof CLI menu |
 
 ## Progress Log
 
@@ -45,3 +49,10 @@ Built 3 new Python programs focused on functions, dictionaries, and interactive 
 - calculate_total.py: Calculates the final product price after applying discounts and tax  using default parameters.
 - word_frequency.py: Cleans text input and counts word occurrences in a sentence based on a minimum word length.
 - contact_book.py: A menu-driven mini contact book using while True loops and dictionaries to add, search, delete, and view contacts.
+
+### Day 5 (25/12/2026)
+Today I built 3 more programs using functions, `while True`, and `try/except`:
+- `safe_divider.py`
+- `safe_list_picker.py`
+- `safe_calculator.py`
+- 
